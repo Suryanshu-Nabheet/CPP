@@ -1,4 +1,4 @@
-# C++ Competitive Programming Course - ZCO Preparation
+# CPP
 
 ## From Zero to Hero: Complete C++ Guide for ZCO (Zonal Computing Olympiad)
 
