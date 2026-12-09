@@ -1,8 +1,8 @@
 # CPP
 
-## From Zero to Hero: Complete C++ Guide for ZCO (Zonal Computing Olympiad)
+## C++ Guide for ZCO (Zonal Computing Olympiad)
 
-This comprehensive course will take you from beginner to advanced competitive programmer, specifically designed to help you qualify for ZCO.
+A course that starts with C++ basics and moves through data structures and algorithms, aimed at ZCO preparation.
 
 ---
 
